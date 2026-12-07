@@ -111,7 +111,7 @@ until you connect Firebase, so it runs with no setup.
 
 ---
 
-## Connecting Firebase (optional)
+## Connecting Firebase
 
 The app uses Firebase Firestore if it finds a `firebase_credentials.json`
 service-account file in this folder; otherwise it uses the local demo store.
